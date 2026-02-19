@@ -86,8 +86,8 @@ I enjoy working at the intersection of:
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Your LinkedIn URL]
-- 📧 Email: your.email@example.com
+- 💼 LinkedIn: https://www.linkedin.com/in/srikar-nekkalapu-8207ab214/
+- 📧 Email: srikar.nekkalapu123@gmail.com
 - 🌐 Portfolio: Coming Soon
 
 ---
