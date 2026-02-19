@@ -67,14 +67,6 @@ I enjoy working at the intersection of:
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
-
----
-
 ## 🎯 Career Goals
 
 - 📌 Become a high-impact AI/ML Engineer  
